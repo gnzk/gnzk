@@ -1,4 +1,4 @@
-## Bem-vindo(a) ao perfil 😁
+## Bem-vindo(a)
 
  <div>
    <a href="https://github.com/gnzk">
